@@ -1,4 +1,5 @@
 // Memory retrieval for the memeval harness (program/v1).
+// Entry v1 — built 29 Nov 2026 for the Memory Systems Challenge.
 // Reads one case {events, request} and writes a ranked list of evidence ids.
 // Method: eligibility filter from the bounty rules, then BM25 over the
 // eligible events (content + canonical name + aliases), with a typo-tolerant
